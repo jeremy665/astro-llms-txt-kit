@@ -1,0 +1,46 @@
+{
+  "name": "astro-llms-txt-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Astro integration that generates a spec-compliant /llms.txt file during astro build for AI search and LLM crawlers.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "astro-integration",
+    "withastro",
+    "astro",
+    "llms-txt",
+    "aeo",
+    "seo",
+    "ai-search",
+    "llm"
+  ],
+  "author": "Jeremy Adams <jeremy@theseoagent.ai>",
+  "license": "MIT",
+  "homepage": "https://www.theseoagent.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremy665/astro-llms-txt-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/astro-llms-txt-kit/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
